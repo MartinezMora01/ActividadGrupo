@@ -347,27 +347,52 @@
             <h2>Diseño de interfaces</h2>
             <div class="cards-grid">
                 <div class="card card-design-interface">
-                    <img src="https://via.placeholder.com/300" alt="Diseño del perfil de usuario">
-                    <div class="card-description">Interfaz del perfil de usuario con acceso rápido a su historial y configuraciones.</div>
-                    <div class="card-author">Autor: David Sánchez</div>
+                    <img src="img/aimar1.jpeg" alt="Diseño de login para calificaciones">
+                    <div class="card-description">Interfaz del perfil de usuario con acceso rápido a su historial de calificaciones.</div>
+                    <div class="card-author">Autor: Aymar Velez</div>
                 </div>
 
                 <div class="card card-design-interface">
-                    <img src="https://via.placeholder.com/300" alt="Diseño de notificaciones">
-                    <div class="card-description">Un diseño claro para las notificaciones del sistema y mensajes de confirmación.</div>
-                    <div class="card-author">Autor: Elena Fernández</div>
+                    <img src="img/aimar2.jpeg" alt="Pagina de matricula">
+                    <div class="card-description">Un diseño claro poder matricularme en las materias.</div>
+                    <div class="card-author">Autor: Aymar Velez</div>
                 </div>
 
                 <div class="card card-design-interface">
-                    <img src="https://via.placeholder.com/300" alt="Diseño del perfil de usuario">
-                    <div class="card-description">Interfaz del perfil de usuario con acceso rápido a su historial y configuraciones.</div>
-                    <div class="card-author">Autor: David Sánchez</div>
+                    <img src="img/aimar4.jpeg" alt="Diseño de págines certificaciones">
+                    <div class="card-description">Interfaz de certificaciones para verlas y descargar.</div>
+                    <div class="card-author">Autor: Aymar Velez</div>
                 </div>
 
                 <div class="card card-design-interface">
-                    <img src="https://via.placeholder.com/300" alt="Diseño de notificaciones">
-                    <div class="card-description">Un diseño claro para las notificaciones del sistema y mensajes de confirmación.</div>
-                    <div class="card-author">Autor: Elena Fernández</div>
+                    <img src="img/aimar5.jpeg" alt="Diseño de página de tareas">
+                    <div class="card-description">Interfaz donde se podrá ver actividades pendientes.</div>
+                    <div class="card-author">Autor: Aymar Velez</div>
+                </div>
+                <div class="card card-design-interface">
+                    <img src="img/aimar3.jpeg" alt="Diseño de chat de grupo o compañeros">
+                    <div class="card-description">Interfaz donde podremos chatear con compañeros o crear grupos.</div>
+                    <div class="card-author">Autor: Aymar Velez</div>
+                </div>
+                 <div class="card card-design-interface">
+                    <img src="img/leidy1.jpeg" alt="Diseño de la inscripción en materias y horarios">
+                    <div class="card-description">Interfaz donde podremos matricularnos en las materias y nuestro horario de preferencia.</div>
+                    <div class="card-author">Autor: Leidy Martinez</div>
+                </div>
+                 <div class="card card-design-interface">
+                    <img src="img/leidy2.jpeg" alt="Certificado y contancias">
+                    <div class="card-description">Interfaz para ver si el estudiante ha complido con sus labores o si tiene algun certificado.</div>
+                    <div class="card-author">Autor: Leidy Martinez</div>
+                </div>
+                 <div class="card card-design-interface">
+                    <img src="img/leidy3.jpeg" alt="Reportes del sistema">
+                    <div class="card-description">Interfaz donde se podrá generar un reporte hacia un estudiante o un docente.</div>
+                    <div class="card-author">Autor: Leidy Martinez</div>
+                </div>
+                 <div class="card card-design-interface">
+                    <img src="img/leidy4.jpeg" alt="Consulta de calificaciones">
+                    <div class="card-description">Página donde veremos las notas del estudiante y su periodo donde las consiguió.</div>
+                    <div class="card-author">Autor: Leidy Martinez</div>
                 </div>
             </div>
         `;
